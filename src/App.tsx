@@ -15,7 +15,7 @@ function App() {
       <h1>Vite + React</h1>
       <UserTable />
       <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
+        Click oooon the Vite and React logos to learn more
       </p>
     </>
   )
